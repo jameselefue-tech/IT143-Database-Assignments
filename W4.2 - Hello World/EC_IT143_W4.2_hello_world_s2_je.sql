@@ -1,0 +1,6 @@
+/*
+NAME:    EC_IT143_W4.2_hello_world_s2_je.sql
+PURPOSE: Step 2 - Begin creating an answer.
+...
+*/
+-- A: Let's ask SQL Server and find out...
